@@ -117,3 +117,6 @@ Configure as variáveis de ambiente no projeto Vercel (banco, `SECRET_KEY`, `COR
 ## Licença
 
 Projeto privado — Jantar de Noivado Mayckon & Duda.
+
+- **Site Oficial do Desenvolvedor:** [Mayckon Dev](https://mayckondev.vercel.app)
+
